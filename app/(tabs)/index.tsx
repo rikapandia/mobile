@@ -14,8 +14,10 @@ export default function HomeScreen() {
       />
 
       {/* SECTION IDENTITAS */}
-      <Text style={styles.name}> Rika D.M Sembiring</Text>
+      {/* SECTION IDENTITAS */}
+      <Text style={styles.name}>Rika D.M Sembiring</Text>
       <Text style={styles.nim}>NIM: 243302621282</Text>
+      <Text style={styles.jurusan}>Sistem Informasi</Text>
 
       {/* SECTION BIO */}
       <View style={styles.bioCard}>
@@ -58,6 +60,13 @@ const styles = StyleSheet.create({
     letterSpacing: 3,
     marginBottom: 25,
   },
+
+  jurusan: {
+  fontSize: 14,
+  color: '#7A2E4F',
+  letterSpacing: 2,
+  marginBottom: 20,
+},
 
  bioCard: {
   backgroundColor: '#FFE4EA',
